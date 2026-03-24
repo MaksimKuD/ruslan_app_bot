@@ -1,0 +1,42 @@
+# --- Бинарные файлы и сборка ---
+# Скомпилированные исполняемые файлы
+main
+bot
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# --- Логи и отчеты ---
+# Файлы логов, которые мы будем писать на VPS
+*.log
+nohup.out
+reports/
+final_report.txt
+
+# --- Зависимости ---
+# Папка vendor обычно не нужна в git, если используется go modules
+vendor/
+
+# --- Конфиденциальные данные ---
+# Если ты решишь вынести ключи Bybit в отдельный файл (советую!)
+config/config.yaml
+config/config.json
+.env
+secret.txt
+
+# --- Временные файлы и редакторы ---
+# JetBrains (GoLand)
+.idea/
+# VS Code
+.vscode/
+*.code-workspace
+# Прочее
+.DS_Store
+tmp/
+
+# --- Данные для бэктеста ---
+# Если у тебя есть тяжелые CSV файлы с историей, их лучше не пушить
+*.csv
+pkg/data/history/
